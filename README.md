@@ -1,6 +1,6 @@
 # 🚀 Self-Hosted LLM Stack (Ollama + Open WebUI)
 
-
+```yaml
 version: '2.4'
 
 services:
@@ -55,7 +55,7 @@ networks:
           gateway: xxxxxx
   web:
     external: true
-
+```
 
 A chill but local AI stack:
 
