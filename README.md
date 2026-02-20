@@ -49,10 +49,6 @@ volumes:
 networks:
   llm-network:
     driver: bridge
-    ipam:
-      config:
-        - subnet: xxxxx
-          gateway: xxxxxx
   web:
     external: true
 ```
@@ -318,7 +314,7 @@ Disable public registration 🔐
 
 ## 📐 Capacity model (current setup)
 
-- Ollama: 8GB RAM / 5 CPUs
+- Ollama: 8GB RAM / 5 CPUs / + GPU
 - WebUI: 512MB RAM / 1 CPU
 - One model loaded
 - One request at a time
@@ -333,7 +329,7 @@ Result:
 To scale:
 
 - Increase OLLAMA_NUM_PARALLEL
-- Add RAM / CPU
+- Add RAM / GPU
 - Or deploy multiple Ollama nodes behind a proxy
 
 ---
